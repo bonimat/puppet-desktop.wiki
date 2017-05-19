@@ -4,3 +4,6 @@
 * Java: Java(TM) SE Runtime Environment (build 1.8.0_131-b11)
 * Pulse secure
 * Git 2.7.4
+
+## Fase 1 : Puppet:
+
