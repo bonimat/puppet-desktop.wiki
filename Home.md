@@ -1,5 +1,5 @@
 # Installazione di un ubuntu desktop.
-## Stato iniziale:
+## Stato iniziale (19/05/2017):
 * Ubuntu 16.04.2 LTS
 * Java: Java(TM) SE Runtime Environment (build 1.8.0_131-b11)
 * Pulse secure
