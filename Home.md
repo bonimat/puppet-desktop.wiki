@@ -5,5 +5,7 @@
 * Pulse secure
 * Git 2.7.4
 
-## Fase 1 : Puppet:
+## Fase 1 : Puppet
+
+## Fase 2 : Docker
 
