@@ -13,6 +13,18 @@ Elenco delle applicazioni che si intendono installare oltre le normali previste 
 - Atom
 - NetBeans
 - Docker
+### Installazione Puppet è sufficiente l'agent):
+
+```
+wget https://apt.puppetlabs.com/puppetlabs-release-pc1-xenial.deb
+sudo dpkg -i puppetlabs-release-pc1-xenial.deb
+sudo apt-get update
+sudo apt-get install -y puppet-agent
+sudo apt-get upgrade -y
+
+```
+
+
 
 ## Fase 2 : Docker
 - Mysql
