@@ -21,6 +21,7 @@ sudo dpkg -i puppetlabs-release-pc1-xenial.deb
 sudo apt-get update
 sudo apt-get install -y puppet-agent
 sudo apt-get upgrade -y
+sudo ln -s /opt/puppetlabs/bin/puppet /usr/local/bin/puppet
 
 ```
 
