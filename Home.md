@@ -33,3 +33,8 @@ sudo ln -s /opt/puppetlabs/bin/puppet /usr/local/bin/puppet
 - Php 7
 - Moodle
 
+### Appunti puppet
+Per creare un nuovo modulo puoi usare il comando :
+```
+puppet module generate <autore>_<nome modulo>
+```
