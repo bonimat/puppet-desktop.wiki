@@ -14,6 +14,8 @@ Elenco delle applicazioni che si intendono installare oltre le normali previste 
 - NetBeans
 - Docker
 - Moodle per docker https://github.com/lucisgit/docker-moodle-dev/tree/master/apache
+  docker run --name dev-moodle-fe -p 80:80 -v /home/user/git/moodle:/var/www/moodle -v /home/user/moodledata:/srv/moodledata -d lucisgit/docker-moodle-apache-dev
+
 ### Installazione Puppet è sufficiente l'agent):
 
 ```
