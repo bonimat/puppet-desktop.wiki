@@ -13,6 +13,7 @@ Elenco delle applicazioni che si intendono installare oltre le normali previste 
 - Atom
 - NetBeans
 - Docker
+- Moodle per docker https://github.com/lucisgit/docker-moodle-dev/tree/master/apache
 ### Installazione Puppet è sufficiente l'agent):
 
 ```
